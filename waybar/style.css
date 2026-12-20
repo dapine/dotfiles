@@ -1,0 +1,42 @@
+* {
+    border: none;
+    border-radius: 0;
+    font-family: Fira Code Nerd, sans-serif;
+    font-size: 13px;
+}
+
+window#waybar {
+    background: rgba(50, 50, 50, 1.0);
+    color: white;
+}
+
+tooltip {
+    background: rgba(50, 50, 50, 1.0);
+    border: 1px solid rgba(100, 114, 125, 0.5);
+}
+
+tooltip label {
+    color: white;
+}
+
+#workspaces button {
+    background: rgba(118, 212, 233, 1.0);
+    color: rgba(92, 92, 92, 1.0);
+    padding: 0 0;
+}
+
+#workspaces button.active, #workspaces button.focused {
+    background: rgba(40, 85, 119, 1.0);
+    border: 1px solid rgba(76, 120, 153, 1.0);
+    color: white;
+}
+
+.modules-right > widget > * {
+    padding: 0 3px;
+    border-right: 2px solid rgba(76, 76, 76, 1.0);
+    margin: 4px 0;
+}
+.modules-right > widget:last-child > label,
+.modules-right > widget:last-child > box {
+    border: none;
+}
