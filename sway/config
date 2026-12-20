@@ -13,6 +13,10 @@ exec swayidle -w \
          timeout 600 'swaymsg "output * power off"' resume 'swaymsg "output * power on"' \
          before-sleep 'swaylock -f -c 000000'
 
+input * {
+    natural_scroll enabled
+}
+
 input type:touchpad {
   dwt enabled
   tap enabled
@@ -64,6 +68,8 @@ bindsym $mod+Shift+7 move container to workspace number 7
 bindsym $mod+Shift+8 move container to workspace number 8
 bindsym $mod+Shift+9 move container to workspace number 9
 bindsym $mod+Shift+0 move container to workspace number 10
+bindsym $mod+bracketleft workspace prev
+bindsym $mod+bracketright workspace next
 
 bindsym $mod+b splith
 bindsym $mod+v splitv
@@ -109,15 +115,12 @@ bindsym Mod4+l exec swaylock
 
 for_window [app_id="org.gnome.Calculator"] floating enable, move position center, resize set 20ppt 50ppt
 for_window [app_id="mpv"] floating enable, resize set 80ppt 80ppt
+for_window [app_id="pavucontrol"] floating enable
 
 bar {
     position top
-    status_command i3status
-    colors {
-        statusline #ffffff
-        background #323232
-        inactive_workspace #32323200 #32323200 #5c5c5c
-    }
+    status_command waybar
+    mode invisible
 }
 
 exec_always "pkill kanshi; kanshi"
