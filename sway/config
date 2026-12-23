@@ -33,6 +33,7 @@ input type:keyboard {
 bindsym $mod+Return exec $term
 bindsym $mod+Shift+q kill
 bindsym $mod+d exec $menu
+bindsym $mod+Shift+d exec sh -c 'dir=~/dotfiles/wmenu-scripts; choice=$(ls "$dir" | wmenu); [ -n "$choice" ] && bash "$dir/$choice"'
 
 floating_modifier $mod normal
 
