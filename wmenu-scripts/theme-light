@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+pkill -USR2 -f "foot.*--server" 2>/dev/null || true
+gsettings set org.gnome.desktop.interface color-scheme 'prefer-light' 2>/dev/null || true
+xfconf-query -c xsettings -p /Net/ThemeName -s 'Greybird' 2>/dev/null || true
