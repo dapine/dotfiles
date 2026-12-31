@@ -21,9 +21,10 @@ input type:touchpad {
   dwt enabled
   tap enabled
   natural_scroll disabled
+  click_method clickfinger
   middle_emulation enabled
   accel_profile adaptive
-  pointer_accel 0.1
+  pointer_accel 0.12
 }
 
 input type:keyboard {
